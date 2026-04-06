@@ -50,7 +50,7 @@
     "jest": "^30.3.0",
     "ts-jest": "^29.4.6",
     "tsup": "^8.5.1",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.2"
   },
   "main": "./dist/index-exports.js",
   "types": "./dist/index-exports.d.ts",
