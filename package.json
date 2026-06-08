@@ -46,7 +46,7 @@
     "prettier": "^3.8.1",
     "tmp": "^0.2.5",
     "turbo": "^2.8.20",
-    "typescript": "^5.9.3",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.57.1",
     "v8-to-istanbul": "^9.3.0",
     "vitest": "^4.1.1"
